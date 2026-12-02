@@ -1702,6 +1702,25 @@
       }
     },
     {
+      "name": "geminicrashpadhandler.exe",
+      "sha256": "50b6c576e0f1b7fafed5bb96eabd4c3918bb19f79d3a93ce39903eb6c1d78873",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-02T19:36:33Z",
+      "last_checked": "2026-12-02T19:36:33Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "git-cmd.exe",
       "sha256": "4bfcc107687b1f6c60ecfb43fdde792970f2e64f2701689f66409b3dc994751e",
       "sources": [
@@ -2781,6 +2800,25 @@
     },
     {
       "name": "msedgewebview2.exe",
+      "sha256": "4699bf05eb100018afb577dc4ee8eefa4768b27bb44da5fe4c82ca48542bab59",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-02T19:36:36Z",
+      "last_checked": "2026-12-02T19:36:36Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "msedgewebview2.exe",
       "sha256": "65afdc3965a6d1c4ccd5b47801fec8a16db15613d35c8e3a6d1fb6c0da970eea",
       "sources": [
         "virustotal",
@@ -3194,6 +3232,25 @@
       },
       "first_verified": "2026-09-28T09:34:17Z",
       "last_checked": "2026-09-28T09:34:17Z"
+    },
+    {
+      "name": "opera_crashreporter.exe",
+      "sha256": "4ac53b2cf0b2213b0194ea8be19b3eb5d3c93b311148f3c2b8de56d78d8dcc8b",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 66
+      },
+      "first_verified": "2026-12-02T19:36:37Z",
+      "last_checked": "2026-12-02T19:36:37Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
     },
     {
       "name": "opera_crashreporter.exe",
