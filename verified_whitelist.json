@@ -1646,6 +1646,25 @@
     },
     {
       "name": "geminiapplauncher.exe",
+      "sha256": "a10a51f88025b0aa8098938f001f86b4577f5d95da0b317167bdede697d44fa8",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-02T19:35:35Z",
+      "last_checked": "2026-12-02T19:35:35Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "geminiapplauncher.exe",
       "sha256": "ac1134c9731d66b01db825daa5484b3188e8f47a0cb3db90d2cb480504952bed",
       "sources": [
         "virustotal",
@@ -2657,6 +2676,25 @@
       },
       "first_verified": "2026-09-26T21:57:33Z",
       "last_checked": "2026-09-26T21:57:33Z"
+    },
+    {
+      "name": "mousocoreworker.exe",
+      "sha256": "d53742cac10bdfff42052d6ac5e13826c6ecf89988ae791a905e427587245459",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 71
+      },
+      "first_verified": "2026-12-02T19:35:37Z",
+      "last_checked": "2026-12-02T19:35:37Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
     },
     {
       "name": "mousocoreworker.exe",
@@ -4430,6 +4468,25 @@
     },
     {
       "name": "updater.exe",
+      "sha256": "800e37661952f09928c48685063a8842787c377bc93be2f0c95cb6878974d85c",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-02T19:35:38Z",
+      "last_checked": "2026-12-02T19:35:38Z",
+      "hybrid_analysis": {
+        "verdict": "whitelisted"
+      }
+    },
+    {
+      "name": "updater.exe",
       "sha256": "b676c1145f17a9c3d74cc66ad2708550698f1e6a789e37b1715e32cf0127bfdc",
       "sources": [
         "virustotal",
@@ -5006,6 +5063,25 @@
       "last_checked": "2026-10-02T09:30:37Z",
       "hybrid_analysis": {
         "verdict": "no specific threat"
+      }
+    },
+    {
+      "name": "ykman-svc.exe",
+      "sha256": "4e40f7dd0b8c7d6bad8dacc34f02b7f0e120135ad636950dc57636827100c388",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-02T19:35:40Z",
+      "last_checked": "2026-12-02T19:35:40Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
       }
     }
   ]
