@@ -1917,6 +1917,25 @@
     },
     {
       "name": "identity_helper.exe",
+      "sha256": "c80e2d65bca9dd0bd8994c4970d86770a7cd0278a7e27634192bdfd6789d9530",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-02T20:01:01Z",
+      "last_checked": "2026-12-02T20:01:01Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "identity_helper.exe",
       "sha256": "f1a5e1e5898065916f3476a56f597f05c7d4d9f40884ef91a9949f5e7279fe3f",
       "sources": [
         "virustotal",
